@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Global Fex Agency - Your trusted partner for global job opportunities in Dubai and beyond.">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="index.css">
+    <title>Global Fex Agency - Global Job Opportunities</title>
+    <script>
+        // Set backend URL from environment or use default
+        window.BACKEND_URL = window.BACKEND_URL || 
+                            (document.currentScript?.dataset?.backendUrl) || 
+                            localStorage.getItem('backendUrl') || 
+                            (typeof process !== 'undefined' && process.env.REACT_APP_BACKEND_URL) ||
+                            'http://localhost:3000';
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <nav aria-label="Primary navigation" class="navbar">
+        <div class="nav_header">
+            <a href="#home" class="logo">
+                <img src="logo.png" alt="Global Fex Agency Logo" class="logo-img">
+                <span>Global Fex Agency</span>
+            </a>
+        </div>
+
+        <button class="nav_menu_btn" id="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <i class="ri-menu-line"></i>
+        </button>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <main id="main-content">
+        <header class="section_container header_container" id="home">
+            <div class="header-image">
+                <img class="carousel-image" src="1.jpg" alt="Global Fex Agency team collaboration">
+                <img class="carousel-image" src="2.jpg" alt="Professional workspace environment">
+                <img class="carousel-image" src="3.jpg" alt="Global business network">
+                <img class="carousel-image" src="4.jpg" alt="Career development opportunities">
+                <img class="carousel-image" src="5.jpg" alt="Dubai job market showcase">
+                <img class="carousel-image" src="6.jpg" alt="International employment solutions">
+                <img class="carousel-image" src="7.jpg" alt="Professional growth pathways">
+            </div>
+            
+            <div class="header_overlay"></div>
+            <div class="header-content">
+                <h1>Welcome to Global Fex Agency Dubai</h1>
+                <p>Your trusted partner in global jobs </p>
+                <button class="apply-btn" id="apply-btn">Apply Now</button>
+            </div>
+        </header>
+
+        <section class="stats_section">
+            <div class="stats_container">
+                <div class="stat-item">
+                    <div class="stat-number">100,000</div>
+                    <div class="stat-label">Jobs Available</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">1,482</div>
+                    <div class="stat-label">Today's Applicants</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">920,000</div>
+                    <div class="stat-label">Working Currently</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Years of Service</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section_container services_section">
+            <div class="section-heading">
+                <span>Our Services</span>
+                <h2>Passport & Travel Services</h2>
+                <p>Explore our support services for passport applications, visa processing, flights, and hotel booking.</p>
+            </div>
+            <div class="service-grid">
+                <article class="service-card">
+                    <div class="service-icon">📄</div>
+                    <h3>Passport Application</h3>
+                    <p>Submit your passport details, pay the processing fee, and receive immediate confirmation once payment is complete.</p>
+                    <button class="service-btn" id="passport-btn">Start Passport Application</button>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">🛂</div>
+                    <h3>Visa Application</h3>
+                    <p>Get help applying for the right visa for your travel, work, or residency application.</p>
+                    <button class="service-btn contact-service" data-service="Visa Application">Contact Agent</button>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">✈️</div>
+                    <h3>Flight Booking</h3>
+                    <p>Book your next flight at competitive rates with guided support from our travel team.</p>
+                    <button class="service-btn contact-service" data-service="Flight Booking">Contact Agent</button>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">🔁</div>
+                    <h3>Flight Transfer</h3>
+                    <p>Arrange seamless flight transfers and itinerary adjustments through our dedicated agents.</p>
+                    <button class="service-btn contact-service" data-service="Flight Transfer">Contact Agent</button>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">🏨</div>
+                    <h3>Hotel Booking</h3>
+                    <p>Reserve hotels with trusted partners and enjoy tailored accommodation options.</p>
+                    <button class="service-btn contact-service" data-service="Hotel Booking">Contact Agent</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="section_container about_section">
+            <div class="section-heading">
+                <span>About</span>
+                <h2>Jobs</h2>
+                <p>We connect candidates to the following roles across hospitality, logistics, healthcare, administration, and digital services.</p>
+            </div>
+            <div class="job-list">
+                <ul>
+                    <li><span class="job-icon">🏨</span>Hotel Staff</li>
+                    <li><span class="job-icon">🛏️</span>Housekeeping</li>
+                    <li><span class="job-icon">🛡️</span>Security Guards</li>
+                    <li><span class="job-icon">👩‍⚕️</span>Caregivers</li>
+                    <li><span class="job-icon">🚗</span>Drivers</li>
+                    <li><span class="job-icon">🛵</span>Delivery Riders</li>
+                    <li><span class="job-icon">🧹</span>Cleaners</li>
+                    <li><span class="job-icon">💳</span>Cashiers</li>
+                    <li><span class="job-icon">📞</span>Call Center Agents</li>
+                    <li><span class="job-icon">🏥</span>Nurses</li>
+                    <li><span class="job-icon">🏢</span>Office Administrators</li>
+                    <li><span class="job-icon">📊</span>Accountants</li>
+                    <li><span class="job-icon">🎓</span>Teachers</li>
+                    <li><span class="job-icon">💻</span>IT and Digital Marketing Professionals</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section id="testimonials" class="section_container testimonials_section">
+            <div class="section-heading">
+                <span>Testimonials</span>
+                <h2>Our Clients Testimonials</h2>
+                <p>Hear what our satisfied clients have to say about their experience with Global Fex Agency.</p>
+            </div>
+            <div class="testimonials-grid collapsed">
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"Global Fex Agency helped me secure a great job in Dubai. The process was smooth and professional. Highly recommend!"</p>
+                    <div class="testimonial-author">- Sarah Kerubo, Hotel Staff</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"Excellent service for passport application. Fast processing and great customer support throughout."</p>
+                    <div class="testimonial-author">- Michael Achieng, Security Guard</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <p class="testimonial-text">"Got my visa processed quickly. The team was helpful, though there was a small delay in documentation."</p>
+                    <div class="testimonial-author">- Ahmed Hassan, Driver</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"Found my dream job as a nurse in Dubai through Global Fex. Professional and reliable service."</p>
+                    <div class="testimonial-author">- Maria Amani, Nurse</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"The flight booking service was convenient and affordable. Great experience overall."</p>
+                    <div class="testimonial-author">- David Omondi, IT Professional</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <p class="testimonial-text">"Good hotel booking options, but the confirmation process could be faster."</p>
+                    <div class="testimonial-author">- Lisa Njoroge, Teacher</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"Outstanding support for job seekers. Helped me transition to a better career in Dubai."</p>
+                    <div class="testimonial-author">- James Korir, Security Guard</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"The call center job placement was perfect. Training and support were excellent."</p>
+                    <div class="testimonial-author">- Fatima Al-Zahra, Call Center Agent</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <p class="testimonial-text">"Visa application went well, but there were some additional fees I wasn't expecting."</p>
+                    <div class="testimonial-author">- Robert Nyachae, Accountant</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"Amazing experience with the housekeeping job placement. Very supportive team."</p>
+                    <div class="testimonial-author">- Anna Mwangi, Housekeeper</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"Delivery rider position was exactly what I needed. Global Fex made it happen."</p>
+                    <div class="testimonial-author">- Carlos Ndegwa, Delivery Rider</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <p class="testimonial-text">"Flight transfer service was okay, but communication could be improved."</p>
+                    <div class="testimonial-author">- Yuki Tamara, Office Administrator</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"Exceptional service for digital marketing professionals. Found my ideal role quickly."</p>
+                    <div class="testimonial-author">- Emma Onchiri, Digital Marketer</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"The cashier position I got through Global Fex exceeded my expectations."</p>
+                    <div class="testimonial-author">- Hassan Ali, Cashier</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <p class="testimonial-text">"Passport renewal was processed efficiently, though the wait time was longer than expected."</p>
+                    <div class="testimonial-author">- Priya Sifuma, Cleaner</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"Outstanding caregiver placement service. They matched me perfectly with my current role."</p>
+                    <div class="testimonial-author">- Thomas Mutua, Caregiver</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"The driver job opportunity in Dubai was life-changing. Thank you Global Fex!"</p>
+                    <div class="testimonial-author">- Mohammed Al-Rashid, Driver</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <p class="testimonial-text">"Hotel booking was convenient, but I wish there were more options for budget accommodations."</p>
+                    <div class="testimonial-author">- Sofia Okemwa, Teacher</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"Security guard position was secured seamlessly. Professional service from start to finish."</p>
+                    <div class="testimonial-author">- John Kamau, Security Guard</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"IT professional placement was exceptional. They understood my requirements perfectly."</p>
+                    <div class="testimonial-author">- David Odiambo, IT Specialist</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <p class="testimonial-text">"Flight booking service was good, but the ticket confirmation took longer than expected."</p>
+                    <div class="testimonial-author">- Isabella Nyanchama, Accountant</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"Nurse position in Dubai was exactly what I was looking for. Global Fex delivered."</p>
+                    <div class="testimonial-author">- Aisha Juma, Nurse</div>
+                </article>
+                
+                <article class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"The office administrator role I got has been fantastic. Great support throughout the process."</p>
+                    <div class="testimonial-author">- Oliver Mulei , Office Administrator</div>
+                </article>
+            </div>
+            <button id="show-more-testimonials" class="show-more-btn" type="button">See More Reviews</button>
+        </section>
+        
+        <section id="contact" class="section_container contact_section">
+            <div class="section-heading">
+                <span>Contact</span>
+                <h2>Ready to Connect.</h2>
+                <p>Connect with Global Fex Agency for fast response and reliable support.</p>
+            </div>
+            <div class="contact-grid">
+                <article class="contact-card">
+                    <h3><i class="ri-map-pin-line"></i> Location</h3>
+                    <p>Dubai, United Arab Emirates</p>
+                    <p>Global Fex Agency office in the heart of Dubai, ready to support your job search and travel needs.</p>
+                </article>
+                <article class="contact-card">
+                    <h3><i class="ri-mail-line"></i> Contact</h3>
+                    <p>Email: <a href="mailto:globalfexagency@gmail.com">globalfexagency@gmail.com</a></p>
+                    <p>WhatsApp: <a href="https://wa.me/254140009030">+254 1400 09030</a></p>
+                    <p>Available for fast replies and detailed guidance.</p>
+                </article>
+                <article class="contact-card">
+                    <h3><i class="ri-link"></i> Quick Links</h3>
+                    <ul class="contact-links">
+                        <li><a class="contact-link" href="#faq">FAQ'S</a></li>
+                        <li><a class="contact-link" href="#terms">Terms of Service</a></li>
+                        <li><a class="contact-link" href="#privacy">Privacy Policy</a></li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+        
+        <!-- Application Modal -->
+        <div id="apply-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" id="close-modal">&times;</span>
+                <h2>Apply for Global Jobs</h2>
+                <form id="apply-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="country">Country</label>
+                        <input type="text" id="country" name="country" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="desired-job">Desired Job</label>
+                        <select id="desired-job" name="desired-job" required>
+                            <option value="">Select a job or choose any job available</option>
+                            <option value="any">Any job available</option>
+                            <option value="hotel-staff">Hotel Staff</option>
+                            <option value="housekeeping">Housekeeping</option>
+                            <option value="security-guard">Security Guard</option>
+                            <option value="caregiver">Caregiver</option>
+                            <option value="driver">Driver</option>
+                            <option value="delivery-rider">Delivery Rider</option>
+                            <option value="cleaner">Cleaner</option>
+                            <option value="cashier">Cashier</option>
+                            <option value="call-center-agent">Call Center Agent</option>
+                            <option value="nurse">Nurse</option>
+                            <option value="office-administrator">Office Administrator</option>
+                            <option value="accountant">Accountant</option>
+                            <option value="teacher">Teacher</option>
+                            <option value="digital-marketing">IT / Digital Marketing</option>
+                        </select>
+                    </div>
+                    <button type="button" id="submit-btn" class="submit-btn">Submit Application (2000 KSH)</button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Passport Modal -->
+        <div id="passport-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" id="close-passport">&times;</span>
+                <h2>Passport Application</h2>
+                <form id="passport-form">
+                    <div class="form-group">
+                        <label for="passport-name">Full Name</label>
+                        <input type="text" id="passport-name" name="passport-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="passport-email">Email</label>
+                        <input type="email" id="passport-email" name="passport-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="passport-country">Country</label>
+                        <input type="text" id="passport-country" name="passport-country" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="passport-phone">Phone Number</label>
+                        <input type="tel" id="passport-phone" name="passport-phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="national-id">National ID No.</label>
+                        <input type="text" id="national-id" name="national-id" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="passport-photo">Passport Size Photo (white background)</label>
+                        <input type="file" id="passport-photo" name="passport-photo" accept="image/*" required>
+                    </div>
+                    
+                    <button type="button" id="passport-submit-btn" class="submit-btn">Proceed to Payment (12500 KSH)</button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Payment Modal -->
+        <div id="payment-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" id="close-payment">&times;</span>
+                <h2>Payment Required</h2>
+                <p id="payment-description">Application fee: 2000 KSH</p>
+                <button id="pay-btn" class="pay-btn">Pay Now</button>
+            </div>
+        </div>
+        
+        <!-- Success Modal -->
+        <div id="success-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" id="close-success">&times;</span>
+                <h2>Submission Successful!</h2>
+                <p id="success-message">Your application has been submitted successfully. We will contact you soon.</p>
+                <button id="ok-btn" class="ok-btn">OK</button>
+            </div>
+        </div>
+    </main>
+
+<a href="https://wa.me/254140009030" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+    <i class="ri-whatsapp-fill"></i>
+</a>
+
+    <script src="index.js"></script>
+</body>
+</html>
